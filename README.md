@@ -1,2 +1,2 @@
-# D-a-de-Reyes
+# D-i-a-de-Reyes
 Nacimiento de día de Reyes 
